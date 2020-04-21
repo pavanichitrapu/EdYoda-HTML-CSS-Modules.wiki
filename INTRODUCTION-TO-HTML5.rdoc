@@ -1,0 +1,10 @@
+**# HTML5**
+***
+
+HTML stands for  Hyper Text Markup Language 
+ It is one of 3 core development technologies which are HTML , CSS and Java Script.
+
+
+
+
+
